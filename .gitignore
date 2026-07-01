@@ -2,3 +2,4 @@
 venv-agent
 venv-scan
 .idea
+__pycache__
