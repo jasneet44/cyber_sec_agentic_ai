@@ -1,0 +1,58 @@
+[remediation_agent]: Here are the remediation recommendations, ordered from high to
+ low severity. Duplicate findings pointing to the same code locations have been consolidated for clarity.
+
+**High Severity**
+1. **File:** `test_samples\vulnerable_sample.py`, **Line:** 15
+   **Risk:** Using `os.system()` with string concatenation passes untrusted input directly to the shell, enabling arbitrary command injection.
+   **Fix:** Replace `os.system()` with `subprocess.run()` using a list of arguments and `shell=False`.
+   ```python
+   subprocess.run(["echo", user_input], shell=False)
+   ```
+
+2. **File:** `test_samples\vulnerable_sample.py`, **Line:** 20
+   **Risk:** Setting `shell=True` in `subprocess.call()` causes the command to be i
+nterpreted by the system shell, which can execute injected commands if `cmd` is untrusted.
+   **Fix:** Pass the command as a list of strings and explicitly set `shell=False`.
+   ```python
+   subprocess.call(cmd, shell=False)  # Ensure `cmd` is passed as a list, e.g., ["ls", "-l"]
+   ```
+
+3. **File:** `test_samples\vulnerable_sample.py`, **Line:** 25
+   **Risk:** MD5 is cryptographically broken and susceptible to collision attacks, making it unsafe for integrity verification or security hashing.
+   **Fix:** Upgrade to a modern, collision-resistant algorithm like SHA-256.       
+   ```python
+   return hashlib.sha256(data.encode()).hexdigest()
+   ```
+
+**Medium Severity**
+4. **File:** `test_samples\vulnerable_sample.py`, **Line:** 30
+   **Risk:** `eval()` dynamically executes Python code, allowing attackers to run arbitrary system commands if they control the input string.
+   **Fix:** Replace `eval()` with `ast.literal_eval()` to safely parse Python literals without executing code.
+   ```python
+   import ast
+   return ast.literal_eval(expr)
+   ```
+
+5. **File:** `test_samples\vulnerable_sample.py`, **Line:** 35
+   **Risk:** Building SQL queries via string formatting allows attackers to inject malicious SQL syntax, potentially bypassing authentication or exfiltrating data.   
+   **Fix:** Use parameterized queries to safely bind variables, letting the database driver handle escaping.
+   ```python
+   query = "SELECT * FROM %s WHERE id = %s"
+   cursor.execute(query, (table, user_id))
+   ```
+
+**Low Severity**
+6. **File:** `test_samples\vulnerable_sample.py`, **Line:** 10
+   **Risk:** Hardcoding passwords in source code exposes credentials to version control history and anyone with read access to the repository.
+   **Fix:** Move the credential to an environment variable or a dedicated secrets manager.
+   ```python
+   import os
+   DB_PASSWORD = os.environ.get("DB_PASSWORD")
+   ```
+
+7. **File:** `test_samples\vulnerable_sample.py`, **Line:** 7
+   **Risk:** Importing `subprocess` without strict usage guidelines increases the attack surface for command injection vulnerabilities.
+   **Fix:** Retain the import but enforce `shell=False` and list-based arguments in all subprocess calls throughout the codebase.
+   ```python
+   import subprocess  # Ensure all usages follow: subprocess.run(["cmd", "arg"], shell=False)
+   ```

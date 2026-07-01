@@ -1,0 +1,535 @@
+{
+  "CVE-2019-11358": {
+    "cve_id": "CVE-2019-11358",
+    "cvss_version": "V31",
+    "base_score": 6.1,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+  },
+  "CVE-2019-12308": {
+    "cve_id": "CVE-2019-12308",
+    "cvss_version": "V30",
+    "base_score": 6.1,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+  },
+  "CVE-2019-12781": {
+    "cve_id": "CVE-2019-12781",
+    "cvss_version": "V30",
+    "base_score": 5.3,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+  },
+  "CVE-2019-14232": {
+    "cve_id": "CVE-2019-14232",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2019-14233": {
+    "cve_id": "CVE-2019-14233",
+    "cvss_version": "V30",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2019-14234": {
+    "cve_id": "CVE-2019-14234",
+    "cvss_version": "V30",
+    "base_score": 9.8,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2019-14235": {
+    "cve_id": "CVE-2019-14235",
+    "cvss_version": "V30",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2019-19118": {
+    "cve_id": "CVE-2019-19118",
+    "cvss_version": "V31",
+    "base_score": 6.5,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
+  },
+  "CVE-2019-19844": {
+    "cve_id": "CVE-2019-19844",
+    "cvss_version": "V31",
+    "base_score": 9.8,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2019-19911": {
+    "cve_id": "CVE-2019-19911",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2020-10177": {
+    "cve_id": "CVE-2020-10177",
+    "cvss_version": "V31",
+    "base_score": 5.5,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+  },
+  "CVE-2020-10378": {
+    "cve_id": "CVE-2020-10378",
+    "cvss_version": "V31",
+    "base_score": 5.5,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+  },
+  "CVE-2020-10379": {
+    "cve_id": "CVE-2020-10379",
+    "cvss_version": "V31",
+    "base_score": 7.8,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2020-10994": {
+    "cve_id": "CVE-2020-10994",
+    "cvss_version": "V31",
+    "base_score": 5.5,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2020-11538": {
+    "cve_id": "CVE-2020-11538",
+    "cvss_version": "V31",
+    "base_score": 8.1,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2020-13254": {
+    "cve_id": "CVE-2020-13254",
+    "cvss_version": "V31",
+    "base_score": 5.9,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+  },
+  "CVE-2020-13596": {
+    "cve_id": "CVE-2020-13596",
+    "cvss_version": "V31",
+    "base_score": 6.1,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+  },
+  "CVE-2020-24583": {
+    "cve_id": "CVE-2020-24583",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+  },
+  "CVE-2020-24584": {
+    "cve_id": "CVE-2020-24584",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+  },
+  "CVE-2020-35653": {
+    "cve_id": "CVE-2020-35653",
+    "cvss_version": "V31",
+    "base_score": 7.1,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H"
+  },
+  "CVE-2020-35654": {
+    "cve_id": "CVE-2020-35654",
+    "cvss_version": "V31",
+    "base_score": 8.8,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2020-35655": {
+    "cve_id": "CVE-2020-35655",
+    "cvss_version": "V31",
+    "base_score": 5.4,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L"
+  },
+  "CVE-2020-5310": {
+    "cve_id": "CVE-2020-5310",
+    "cvss_version": "V31",
+    "base_score": 8.8,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2020-5311": {
+    "cve_id": "CVE-2020-5311",
+    "cvss_version": "V31",
+    "base_score": 9.8,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2020-5312": {
+    "cve_id": "CVE-2020-5312",
+    "cvss_version": "V31",
+    "base_score": 9.8,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2020-5313": {
+    "cve_id": "CVE-2020-5313",
+    "cvss_version": "V31",
+    "base_score": 7.1,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H"
+  },
+  "CVE-2020-7471": {
+    "cve_id": "CVE-2020-7471",
+    "cvss_version": "V31",
+    "base_score": 9.8,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2020-9402": {
+    "cve_id": "CVE-2020-9402",
+    "cvss_version": "V31",
+    "base_score": 8.8,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2021-23437": {
+    "cve_id": "CVE-2021-23437",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-25287": {
+    "cve_id": "CVE-2021-25287",
+    "cvss_version": "V31",
+    "base_score": 9.1,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+  },
+  "CVE-2021-25288": {
+    "cve_id": "CVE-2021-25288",
+    "cvss_version": "V31",
+    "base_score": 9.1,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+  },
+  "CVE-2021-25289": {
+    "cve_id": "CVE-2021-25289",
+    "cvss_version": "V31",
+    "base_score": 9.8,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2021-25290": {
+    "cve_id": "CVE-2021-25290",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-25291": {
+    "cve_id": "CVE-2021-25291",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-25292": {
+    "cve_id": "CVE-2021-25292",
+    "cvss_version": "V31",
+    "base_score": 6.5,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-25293": {
+    "cve_id": "CVE-2021-25293",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-27921": {
+    "cve_id": "CVE-2021-27921",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-27922": {
+    "cve_id": "CVE-2021-27922",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-27923": {
+    "cve_id": "CVE-2021-27923",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-28658": {
+    "cve_id": "CVE-2021-28658",
+    "cvss_version": "V31",
+    "base_score": 5.3,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+  },
+  "CVE-2021-28675": {
+    "cve_id": "CVE-2021-28675",
+    "cvss_version": "V31",
+    "base_score": 5.5,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-28676": {
+    "cve_id": "CVE-2021-28676",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-28677": {
+    "cve_id": "CVE-2021-28677",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-28678": {
+    "cve_id": "CVE-2021-28678",
+    "cvss_version": "V31",
+    "base_score": 5.5,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-31542": {
+    "cve_id": "CVE-2021-31542",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+  },
+  "CVE-2021-32052": {
+    "cve_id": "CVE-2021-32052",
+    "cvss_version": "V31",
+    "base_score": 6.1,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+  },
+  "CVE-2021-3281": {
+    "cve_id": "CVE-2021-3281",
+    "cvss_version": "V31",
+    "base_score": 5.3,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+  },
+  "CVE-2021-33203": {
+    "cve_id": "CVE-2021-33203",
+    "cvss_version": "V31",
+    "base_score": 4.9,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
+  },
+  "CVE-2021-33571": {
+    "cve_id": "CVE-2021-33571",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+  },
+  "CVE-2021-34552": {
+    "cve_id": "CVE-2021-34552",
+    "cvss_version": "V31",
+    "base_score": 9.8,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2021-44420": {
+    "cve_id": "CVE-2021-44420",
+    "cvss_version": "V31",
+    "base_score": 7.3,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+  },
+  "CVE-2021-45115": {
+    "cve_id": "CVE-2021-45115",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2021-45116": {
+    "cve_id": "CVE-2021-45116",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+  },
+  "CVE-2021-45452": {
+    "cve_id": "CVE-2021-45452",
+    "cvss_version": "V31",
+    "base_score": 5.3,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+  },
+  "CVE-2022-22815": {
+    "cve_id": "CVE-2022-22815",
+    "cvss_version": "V31",
+    "base_score": 6.5,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+  },
+  "CVE-2022-22816": {
+    "cve_id": "CVE-2022-22816",
+    "cvss_version": "V31",
+    "base_score": 6.5,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+  },
+  "CVE-2022-22817": {
+    "cve_id": "CVE-2022-22817",
+    "cvss_version": "V31",
+    "base_score": 9.8,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2022-22818": {
+    "cve_id": "CVE-2022-22818",
+    "cvss_version": "V31",
+    "base_score": 6.1,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+  },
+  "CVE-2022-23833": {
+    "cve_id": "CVE-2022-23833",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2022-24303": {
+    "cve_id": "CVE-2022-24303",
+    "cvss_version": "V31",
+    "base_score": 9.1,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
+  },
+  "CVE-2022-28346": {
+    "cve_id": "CVE-2022-28346",
+    "cvss_version": "V31",
+    "base_score": 9.8,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2022-28347": {
+    "cve_id": "CVE-2022-28347",
+    "cvss_version": "V31",
+    "base_score": 9.8,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2022-36359": {
+    "cve_id": "CVE-2022-36359",
+    "cvss_version": "V31",
+    "base_score": 8.8,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2022-45198": {
+    "cve_id": "CVE-2022-45198",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2023-44271": {
+    "cve_id": "CVE-2023-44271",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2023-4863": {
+    "cve_id": "CVE-2023-4863",
+    "cvss_version": "V31",
+    "base_score": 8.8,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2023-50447": {
+    "cve_id": "CVE-2023-50447",
+    "cvss_version": "V31",
+    "base_score": 8.1,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2024-28219": {
+    "cve_id": "CVE-2024-28219",
+    "cvss_version": "V31",
+    "base_score": 6.7,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H"
+  },
+  "CVE-2024-45231": {
+    "cve_id": "CVE-2024-45231",
+    "cvss_version": "V31",
+    "base_score": 5.3,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+  },
+  "CVE-2025-48432": {
+    "cve_id": "CVE-2025-48432",
+    "cvss_version": "V31",
+    "base_score": 4.0,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:N"
+  },
+  "CVE-2025-57833": {
+    "cve_id": "CVE-2025-57833",
+    "cvss_version": "V31",
+    "base_score": 7.1,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N"
+  },
+  "CVE-2025-64458": {
+    "cve_id": "CVE-2025-64458",
+    "cvss_version": "V31",
+    "base_score": 7.5,
+    "base_severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2025-64459": {
+    "cve_id": "CVE-2025-64459",
+    "cvss_version": "V31",
+    "base_score": 9.1,
+    "base_severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+  },
+  "CVE-2026-42308": {
+    "cve_id": "CVE-2026-42308",
+    "cvss_version": "V31",
+    "base_score": 5.5,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "CVE-2026-42310": {
+    "cve_id": "CVE-2026-42310",
+    "cvss_version": "V31",
+    "base_score": 5.5,
+    "base_severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+  },
+  "GHSA-4fx9-vc88-q2xc": {
+    "cve_id": "GHSA-4fx9-vc88-q2xc",
+    "error": "Client error '404 Not Found' for url 'https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=GHSA-4fx9-vc88-q2xc'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
+  "GHSA-jgpv-4h4c-xhw3": {
+    "cve_id": "GHSA-jgpv-4h4c-xhw3",
+    "error": "Client error '404 Not Found' for url 'https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=GHSA-jgpv-4h4c-xhw3'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  }
+}

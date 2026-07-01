@@ -1,0 +1,515 @@
+{
+  "CWE-117": {
+    "cwe": "CWE-117",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-117. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-120": {
+    "cwe": "CWE-120",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-120. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-125": {
+    "cwe": "CWE-125",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-125. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-1321": {
+    "cwe": "CWE-1321",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-1321. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-1333": {
+    "cwe": "CWE-1333",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-1333. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-190": {
+    "cwe": "CWE-190",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-190. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-20": {
+    "cwe": "CWE-20",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-20. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-200": {
+    "cwe": "CWE-200",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-200. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-203": {
+    "cwe": "CWE-203",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-203. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-22": {
+    "cwe": "CWE-22",
+    "examples": [
+      {
+        "edb_id": "43189",
+        "description": "Android Gmail < 7.11.5.176568039 - Directory Traversal in Attachment Download",
+        "date_published": "2017-11-28",
+        "cve_ids": [],
+        "verified": true
+      },
+      {
+        "edb_id": "41352",
+        "description": "LG G4 - lghashstorageserver Directory Traversal",
+        "date_published": "2017-02-14",
+        "cve_ids": [],
+        "verified": true
+      },
+      {
+        "edb_id": "45192",
+        "description": "Android - Directory Traversal over USB via Injection in blkid Output",
+        "date_published": "2018-08-13",
+        "cve_ids": [
+          "CVE-2018-9445"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "45192",
+        "description": "Android - Directory Traversal over USB via Injection in blkid Output",
+        "date_published": "2018-08-13",
+        "cve_ids": [
+          "CVE-2018-9445"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "50897",
+        "description": "Bookeen Notea - Directory Traversal",
+        "date_published": "2022-05-11",
+        "cve_ids": [
+          "CVE-2021-45783"
+        ],
+        "verified": false
+      }
+    ],
+    "disclaimer": "These are real exploit-db entries that share this weakness category (CWE) \u2014 illustrative real-world context only. They are NOT evidence that the scanned code matches any specific CVE listed here."
+  },
+  "CWE-252": {
+    "cwe": "CWE-252",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-252. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-259": {
+    "cwe": "CWE-259",
+    "examples": [
+      {
+        "edb_id": "21129",
+        "description": "iBill Management Script - Weak Hard-Coded Password",
+        "date_published": "2001-10-25",
+        "cve_ids": [
+          "CVE-2001-0839"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "51684",
+        "description": "EuroTel ETL3100 - Transmitter Default Credentials",
+        "date_published": "2023-08-21",
+        "cve_ids": [],
+        "verified": false
+      },
+      {
+        "edb_id": "45040",
+        "description": "Microhard Systems 3G/4G Cellular Ethernet and Serial Gateway - Default Credentials",
+        "date_published": "2018-07-17",
+        "cve_ids": [],
+        "verified": false
+      },
+      {
+        "edb_id": "9858",
+        "description": "Riorey RIOS 4.7.0 - Hard-Coded Password",
+        "date_published": "2009-10-08",
+        "cve_ids": [
+          "CVE-2009-3710"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "33739",
+        "description": "Yealink VoIP Phone SIP-T38G - Default Credentials",
+        "date_published": "2014-06-13",
+        "cve_ids": [
+          "CVE-2013-5755"
+        ],
+        "verified": false
+      }
+    ],
+    "disclaimer": "These are real exploit-db entries that share this weakness category (CWE) \u2014 illustrative real-world context only. They are NOT evidence that the scanned code matches any specific CVE listed here."
+  },
+  "CWE-276": {
+    "cwe": "CWE-276",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-276. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-295": {
+    "cwe": "CWE-295",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-295. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-319": {
+    "cwe": "CWE-319",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-319. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-327": {
+    "cwe": "CWE-327",
+    "examples": [
+      {
+        "edb_id": "19838",
+        "description": "CRYPTOCard CRYPTOAdmin 4.1 - Weak Encryption (1)",
+        "date_published": "2000-04-10",
+        "cve_ids": [
+          "CVE-2000-0275"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "19821",
+        "description": "Citrix Metaframe 1.0/1.8 - Weak Encryption",
+        "date_published": "2000-03-29",
+        "cve_ids": [
+          "CVE-2000-0244"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "23611",
+        "description": "OracleAS TopLink Mapping Workbench - Weak Encryption Algorithm",
+        "date_published": "2004-01-28",
+        "cve_ids": [
+          "CVE-2004-2134"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "19364",
+        "description": "Novell Netware 4.1/4.11 - SP5B Remote.NLM Weak Encryption",
+        "date_published": "1999-04-09",
+        "cve_ids": [
+          "CVE-1999-0470"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "20241",
+        "description": "Palm OS 3.5.2 - Weak Encryption",
+        "date_published": "2000-09-26",
+        "cve_ids": [
+          "CVE-2000-1008"
+        ],
+        "verified": true
+      }
+    ],
+    "disclaimer": "These are real exploit-db entries that share this weakness category (CWE) \u2014 illustrative real-world context only. They are NOT evidence that the scanned code matches any specific CVE listed here."
+  },
+  "CWE-345": {
+    "cwe": "CWE-345",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-345. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-377": {
+    "cwe": "CWE-377",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-377. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-400": {
+    "cwe": "CWE-400",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-400. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-407": {
+    "cwe": "CWE-407",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-407. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-409": {
+    "cwe": "CWE-409",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-409. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-494": {
+    "cwe": "CWE-494",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-494. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-522": {
+    "cwe": "CWE-522",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-522. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-524": {
+    "cwe": "CWE-524",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-524. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-539": {
+    "cwe": "CWE-539",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-539. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-601": {
+    "cwe": "CWE-601",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-601. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-640": {
+    "cwe": "CWE-640",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-640. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-665": {
+    "cwe": "CWE-665",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-665. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-669": {
+    "cwe": "CWE-669",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-669. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-670": {
+    "cwe": "CWE-670",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-670. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-674": {
+    "cwe": "CWE-674",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-674. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-680": {
+    "cwe": "CWE-680",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-680. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-74": {
+    "cwe": "CWE-74",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-74. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-770": {
+    "cwe": "CWE-770",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-770. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-78": {
+    "cwe": "CWE-78",
+    "examples": [
+      {
+        "edb_id": "9877",
+        "description": "DWebPro - Command Injection",
+        "date_published": "2009-10-17",
+        "cve_ids": [],
+        "verified": true
+      },
+      {
+        "edb_id": "35852",
+        "description": "Microsoft Lync Server 2010 - 'ReachJoin.aspx' Remote Command Injection",
+        "date_published": "2011-06-13",
+        "cve_ids": [],
+        "verified": true
+      },
+      {
+        "edb_id": "409",
+        "description": "BSD - 'TelnetD' Remote Command Execution (1)",
+        "date_published": "2001-06-09",
+        "cve_ids": [
+          "CVE-2001-0093"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "19520",
+        "description": "BSD - 'TelnetD' Remote Command Execution (2)",
+        "date_published": "2012-07-01",
+        "cve_ids": [],
+        "verified": false
+      },
+      {
+        "edb_id": "38346",
+        "description": "Watchguard XCS - Remote Command Execution (Metasploit)",
+        "date_published": "2015-09-28",
+        "cve_ids": [
+          "CVE-2015-5453",
+          "CVE-2015-5452"
+        ],
+        "verified": true
+      }
+    ],
+    "disclaimer": "These are real exploit-db entries that share this weakness category (CWE) \u2014 illustrative real-world context only. They are NOT evidence that the scanned code matches any specific CVE listed here."
+  },
+  "CWE-787": {
+    "cwe": "CWE-787",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-787. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-79": {
+    "cwe": "CWE-79",
+    "examples": [
+      {
+        "edb_id": "33736",
+        "description": "Plesk 10.4.4/11.0.9 - SSO XML External Entity / Cross-Site Scripting Injection",
+        "date_published": "2014-06-13",
+        "cve_ids": [],
+        "verified": false
+      },
+      {
+        "edb_id": "21319",
+        "description": "Trend Micro Interscan Messaging Security Suite - Persistent Cross-Site Scripting / Cross-Site Request Forgery",
+        "date_published": "2012-09-14",
+        "cve_ids": [
+          "CVE-2012-2996",
+          "CVE-2012-2995"
+        ],
+        "verified": false
+      },
+      {
+        "edb_id": "47633",
+        "description": "Prima Access Control 2.3.35 - 'HwName' Persistent Cross-Site Scripting",
+        "date_published": "2019-11-12",
+        "cve_ids": [
+          "CVE-2019-7671"
+        ],
+        "verified": false
+      },
+      {
+        "edb_id": "37792",
+        "description": "Google Chrome for Android - com.android.browser.application_id Intent Extra Data Cross-Site Scripting",
+        "date_published": "2012-09-12",
+        "cve_ids": [
+          "CVE-2012-4905"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "46766",
+        "description": "Veeam ONE Reporter 9.5.0.3201 - Persistent Cross-Site Scripting",
+        "date_published": "2019-04-30",
+        "cve_ids": [],
+        "verified": false
+      }
+    ],
+    "disclaimer": "These are real exploit-db entries that share this weakness category (CWE) \u2014 illustrative real-world context only. They are NOT evidence that the scanned code matches any specific CVE listed here."
+  },
+  "CWE-835": {
+    "cwe": "CWE-835",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-835. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-89": {
+    "cwe": "CWE-89",
+    "examples": [
+      {
+        "edb_id": "10372",
+        "description": "OPMANAGER - Blind SQL Injection / XPath Injection",
+        "date_published": "2009-12-10",
+        "cve_ids": [],
+        "verified": false
+      },
+      {
+        "edb_id": "35382",
+        "description": "Android WAPPushManager - SQL Injection",
+        "date_published": "2014-11-26",
+        "cve_ids": [
+          "CVE-2014-8507"
+        ],
+        "verified": false
+      },
+      {
+        "edb_id": "29077",
+        "description": "20/20 Applications Data Shed 1.0 - 'f-email.asp?itemID' SQL Injection",
+        "date_published": "2006-11-17",
+        "cve_ids": [
+          "CVE-2006-6067"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "29078",
+        "description": "20/20 Applications Data Shed 1.0 - 'listings.asp' Multiple SQL Injections",
+        "date_published": "2006-11-17",
+        "cve_ids": [
+          "CVE-2006-6067"
+        ],
+        "verified": true
+      },
+      {
+        "edb_id": "29075",
+        "description": "20/20 Auto Gallery 3.2 - Multiple SQL Injections",
+        "date_published": "2006-11-17",
+        "cve_ids": [
+          "CVE-2006-6092"
+        ],
+        "verified": true
+      }
+    ],
+    "disclaimer": "These are real exploit-db entries that share this weakness category (CWE) \u2014 illustrative real-world context only. They are NOT evidence that the scanned code matches any specific CVE listed here."
+  },
+  "CWE-918": {
+    "cwe": "CWE-918",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-918. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-93": {
+    "cwe": "CWE-93",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-93. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-94": {
+    "cwe": "CWE-94",
+    "examples": [],
+    "note": "No keyword mapping defined yet for CWE-94. Add one to CWE_KEYWORDS in exploitdb_tool.py to enable lookups for it."
+  },
+  "CWE-95": {
+    "cwe": "CWE-95",
+    "examples": [
+      {
+        "edb_id": "47157",
+        "description": "Android 7 < 9 - Remote Code Execution",
+        "date_published": "2019-07-24",
+        "cve_ids": [
+          "CVE-2019-2107"
+        ],
+        "verified": false
+      },
+      {
+        "edb_id": "42289",
+        "description": "Australian Education App - Remote Code Execution",
+        "date_published": "2017-06-30",
+        "cve_ids": [],
+        "verified": false
+      },
+      {
+        "edb_id": "42288",
+        "description": "BestSafe Browser - Man In The Middle Remote Code Execution",
+        "date_published": "2017-06-30",
+        "cve_ids": [],
+        "verified": true
+      },
+      {
+        "edb_id": "34088",
+        "description": "Boat Browser 8.0/8.0.1 - Remote Code Execution",
+        "date_published": "2014-07-16",
+        "cve_ids": [
+          "CVE-2014-4968"
+        ],
+        "verified": false
+      },
+      {
+        "edb_id": "42287",
+        "description": "eVestigator Forensic PenTester - Man In The Middle Remote Code Execution",
+        "date_published": "2017-06-30",
+        "cve_ids": [],
+        "verified": true
+      }
+    ],
+    "disclaimer": "These are real exploit-db entries that share this weakness category (CWE) \u2014 illustrative real-world context only. They are NOT evidence that the scanned code matches any specific CVE listed here."
+  }
+}
